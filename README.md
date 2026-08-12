@@ -1,4 +1,6 @@
-<img src="banner.png"/>
+<a href="https://www.u18a.dedyn.io/">
+  <img src="banner.png"/>
+</a>
 
 <div align="center">
   <h1>Duckesteles</h1>
