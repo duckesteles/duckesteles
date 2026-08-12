@@ -10,7 +10,7 @@
 ---
 
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="https://www.u18a.dedyn.io/">
     <img src="https://skillicons.dev/icons?i=arch,cloudflare,workers,github,githubactions,vscodium,neovim " />
   </a>
 </p>
