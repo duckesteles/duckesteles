@@ -1,5 +1,5 @@
 <a href="https://www.u18a.dedyn.io/">
-  <img src="banner.png"/>
+  <img src="ben.webp"/>
 </a>
 
 <div align="center">
